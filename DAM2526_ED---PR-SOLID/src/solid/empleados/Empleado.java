@@ -11,18 +11,29 @@ public class Empleado {
 		this.nombre = nombre;
 		this.puesto = puesto;
 	}
-
-	public void guardarEmpleado() {
-		System.out.println("Conectando a la base de datos...");
-		System.out.println("Empleado " + nombre + " guardado");
+	
+	public int getId() {
+        return id;
+    }
+	
+	public String getNombre() {
+		return nombre;
+	}
+	
+	public String getPuesto() {
+		return puesto;
 	}
 
-	public void eliminarEmpleado() {
-		System.out.println("Conectando a la base de datos...");
-		System.out.println("Empleado " + nombre + " eliminado");
+	public void setId(int id) {
+		this.id = id;
 	}
 
-	public void generarInformeEmpleado() {
-		System.out.println("Generando informe para " + nombre);
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
 	}
+
+	public void setPuesto(String puesto) {
+		this.puesto = puesto;
+	}
+	
 }

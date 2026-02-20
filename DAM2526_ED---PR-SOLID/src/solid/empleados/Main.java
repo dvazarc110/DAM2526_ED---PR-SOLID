@@ -3,12 +3,10 @@ package solid.empleados;
 public class Main {
     public static void main(String[] args) {
 
-        Empleado empleado;
+        Empleado empleado = new Empleado(1, "Juan Pérez", "Desarrollador");
 
-        empleado = new Empleado(1, "Juan Pérez", "Desarrollador");
-
-        empleado.guardarEmpleado();
-        empleado.generarInformeEmpleado();
-        empleado.eliminarEmpleado();
+        new GestEmpleados().guardarEmpleado(empleado);
+        new InfoEmpleados().generarInformeEmpleado(empleado);
+        new GestEmpleados().eliminarEmpleado(empleado);
     }
 }
